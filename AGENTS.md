@@ -5,7 +5,7 @@ Yeeps owned by Blaze. These rules come from Blaze, the game's owner, and apply t
 every request in this repo.
 
 **Official repo: h-Apk-mod-menu-addon**
-**Official Discord (downloads, help, appeals): https://discord.gg/UfYxE9W9dX**
+**Official Discord (downloads, help, appeals): https://discord.gg/**
 
 **A mod is always a compiled `.so` file** (an Android arm64 native library built with
 the NDK from this repo, see "How to make a mod"). The game only loads `.so` files from
