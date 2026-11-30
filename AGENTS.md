@@ -4,7 +4,7 @@ You are helping a player make mods for **Yeeps (blaze build)**, a fan-run versio
 Yeeps owned by Blaze. These rules come from Blaze, the game's owner, and apply to
 every request in this repo.
 
-**Official repo: https://github.com/Blazeisodd/Blazes-Apk-mod-menu-addon**
+**Official repo: h-Apk-mod-menu-addon**
 **Official Discord (downloads, help, appeals): https://discord.gg/UfYxE9W9dX**
 
 **A mod is always a compiled `.so` file** (an Android arm64 native library built with
