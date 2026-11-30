@@ -1,5 +1,6 @@
 # Yeeps mod SDK. Builds the shared BNM + SDK library once, then every mod folder.
 cmake_minimum_required(VERSION 3.18...3.31)
+set(CMAKE_CXX_SCAN_FOR_MODULES OFF)
 project(yeeps_mods CXX)
 
 set(CMAKE_CXX_STANDARD 20)
