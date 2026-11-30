@@ -20,4 +20,4 @@ attached to each run under the repo's **Actions** tab.
 ## Reporting a bad mod
 
 If a mod lags, crashes, griefs or does anything sketchy, report it in the
-Discord: https://discord.gg/UfYxE9W9dX
+Discord: 
