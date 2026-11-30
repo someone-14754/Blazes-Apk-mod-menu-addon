@@ -1,7 +1,7 @@
 // Nova X (the starter menu): a hand menu in the style of ii's Stupid Menu (Gorilla Tag).
 // The layout idea comes from ii's menu; the code is new.
 //   Hold Y (left hand)      -> menu on your left hand, tipped like ii's; turn your palm to you
-//                              (B and the right hand with "Right Hand Menu")
+//                           .   (B and the right hand with "Right Hand Menu")
 //   Touch a button with your other index finger to press it
 //   < and > on the sides    -> previous / next page
 //   Pages: Movement Mods, Rig Mods, Items, Settings, Enabled Mods
