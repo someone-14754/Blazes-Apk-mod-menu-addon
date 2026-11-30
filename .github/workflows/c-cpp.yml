@@ -24,11 +24,11 @@ jobs:
           -DANDROID_PLATFORM=android-29 \
           -DCMAKE_BUILD_TYPE=Release
 
-    - name: NovaX
+    - name: Build NovaX
       run: cmake --build build -j$(nproc)
 
-    - name: NovaX
+    - name: Upload NovaX Artifact
       uses: actions/upload-artifact@v4
       with:
         name: NovaX
-        path: build/**/*.so
+        path: out/*.so
